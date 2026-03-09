@@ -1,0 +1,11 @@
+process_id,process,gap_description,financial_materiality,system_complexity,implementation_effort,impact_score,priority
+P001,Revenue Recognition,IFRS 15 requires 5-step model; current uses completion method,3,3,3,3.0,High
+P002,Lease Accounting,IFRS 16 requires all leases on balance sheet; AS not required,3,3,3,3.0,High
+P003,Fixed Asset Depreciation,Component accounting required; currently treated as single unit,2,2,2,2.0,Medium
+P007,Inventory Valuation,LIFO not permitted under IFRS; system uses LIFO for 3 categories,2,3,2,2.35,High
+P008,Intercompany Eliminations,Additional disclosure requirements under IFRS,1,2,1,1.35,Low
+P009,Tax Provision,Deferred tax methodology differs; IAS 12 vs current approach,2,2,3,2.25,High
+P011,Cash Flow Statement,Direct method preferred; classification differences in financing,2,1,2,1.65,Medium
+P012,Segment Reporting,IFRS 8 management approach differs from current geographic basis,2,2,2,2.0,Medium
+P013,Financial Statements,Presentation changes: additional comparative period required,1,1,2,1.25,Low
+P014,Disclosure Notes,Significantly expanded disclosure requirements under IFRS,2,1,3,1.9,Medium

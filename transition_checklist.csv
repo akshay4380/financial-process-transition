@@ -1,0 +1,15 @@
+phase,timeline,task,owner,risk_flag,status
+Phase 1,Month 1-3,Complete current-state process documentation,Finance,Low,Pending
+Phase 1,Month 1-3,Identify all affected GL accounts and mappings,Finance,Low,Pending
+Phase 1,Month 1-3,Engage IT on system modification requirements,Finance,Medium,Pending
+Phase 1,Month 1-3,Training: IFRS 15 revenue recognition for finance team,Finance,Low,Pending
+Phase 1,Month 1-3,Training: IFRS 16 lease accounting for finance team,Finance,Low,Pending
+Phase 2,Month 4-6,Modify revenue recognition logic in CRM/GL interface,IT,High,Pending
+Phase 2,Month 4-6,Implement right-of-use asset tracking in FAM system,IT,High,Pending
+Phase 2,Month 4-6,Update inventory valuation method in WMS,IT,Medium,Pending
+Phase 2,Month 4-6,Revise deferred tax calculation model,Finance,Medium,Pending
+Phase 2,Month 4-6,Update segment reporting structure in BI system,IT,Medium,Pending
+Phase 3,Month 7-9,Parallel run: produce financial statements under both standards,Finance,High,Pending
+Phase 3,Month 7-9,Validate disclosure notes against IFRS checklist,Finance,Medium,Pending
+Phase 3,Month 7-9,External auditor review of transition adjustments,External,High,Pending
+Phase 3,Month 7-9,Go-live: full IFRS reporting for next fiscal period,Finance,Medium,Pending
